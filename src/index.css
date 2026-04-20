@@ -1,0 +1,27 @@
+
+/* 1. Imports FIRST */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* 2. Tailwind Directives SECOND */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. Your custom layers LAST */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+.font-serif { font-family: 'Playfair Display', serif; }
+body { font-family: 'Plus Jakarta Sans', sans-serif; }
+body {
+  /* This matches the subtle greyish-white background in your screenshot */
+  background-color: #f9f9f9; 
+  margin: 0;
+  font-family: 'Inter', sans-serif; /* Or your preferred font */
+}
